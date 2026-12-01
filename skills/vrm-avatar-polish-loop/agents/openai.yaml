@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRM, MMD & Blender Avatar Polish Loop"
+  short_description: "Evidence-led avatar physics, rig, toggle, and visual QA"
+  default_prompt: "Use $vrm-avatar-polish-loop to repair and validate this VRM, MMD/Ammo, or Blender avatar with reversible candidates and bounded visual evidence."

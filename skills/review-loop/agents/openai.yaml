@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Loop"
+  short_description: "Bounded evidence review with two-pass convergence"
+  default_prompt: "Use $review-loop to inspect this artifact first, ask only consequential questions, preserve originals, and run a bounded evidence-backed review until two clean passes or an honest checkpoint."
