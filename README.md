@@ -1,21 +1,23 @@
 # frontend-skills
 
-Curated collection of AI agent skills used to design and engineer the **7didan** and **THE THIRD EYE** frontends — combining editorial choreography, real-time Three.js and React Three Fiber scenes, GSAP timelines, Blender/Web3D asset pipelines, Impeccable craft-floor enforcement, and automated Playwright visual verification.
+Curated collection of AI agent skills used to design and engineer the **7didan**, **THE THIRD EYE**, and **my_portfolio (TRACE)** frontends — combining editorial choreography, real-time Three.js and React Three Fiber scenes, GSAP timelines, Blender/Web3D asset pipelines, Impeccable craft-floor enforcement, Emil Kowalski's design engineering motion rules, Taste-Skill anti-default discipline, and automated Playwright visual verification.
 
-## Included Skills (`61`)
+## Included Skills (`63`)
 
-### Editorial Choreography & Design Craft (`5`)
+### Editorial Choreography & Design Craft (`6`)
 | Skill | Role |
 | --- | --- |
 | [`unslop-editorial-hero`](skills/unslop-editorial-hero/SKILL.md) | 5-beat reel blueprint: strip eyebrows/slop, start-lights preloader, dramatic 3D wake, liquid cursor reveal, and scroll-into-visor portal |
 | [`impeccable`](skills/impeccable/SKILL.md) | Design system architecture, craft floor bans, Operate/Persuade modes, and mechanical UI detector |
+| [`taste-skill`](skills/taste-skill/SKILL.md) | Design Read inference, variance/motion/density dials, single-accent color lock, and anti-default frontend discipline |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Distinctive aesthetic direction, intentional typography, and anti-template visual craft |
 | [`modern-web-design`](skills/modern-web-design/SKILL.md) | Scrollytelling, container queries, view transitions, and performance-first layout patterns |
 | [`web-design-guidelines`](skills/web-design-guidelines/SKILL.md) | Accessibility, contrast compliance, and UI review checklist |
 
-### Motion, Animation & Video (`8`)
+### Motion, Animation & Video (`9`)
 | Skill | Role |
 | --- | --- |
+| [`emil-design-eng`](skills/emil-design-eng/SKILL.md) | Emil Kowalski's UI motion decision framework, signature easing curves, tactile press states, springs, and transform/opacity performance rules |
 | [`design-motion-principles`](skills/design-motion-principles/SKILL.md) | Purposeful motion choreography and anti-slop transition principles |
 | [`animate`](skills/animate/SKILL.md) | React/Next.js transitions, easing curves, and micro-interaction patterns |
 | [`motion-framer`](skills/motion-framer/SKILL.md) | Framer Motion / Motion spring physics, gestures, layout animations, and `AnimatePresence` |
