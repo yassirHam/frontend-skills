@@ -17,6 +17,19 @@
 
 ---
 
+## Why `frontend-skills`? (Key Benefits)
+
+Out-of-the-box AI coding agents default to generic purple-gradient SaaS templates, uncalibrated Three.js lighting, and unoptimized React renders. These 15 modular skills enforce real production craft automatically:
+
+| Default AI frontend output | With `frontend-skills` |
+| --- | --- |
+| Generic SaaS hero, eyebrow spam, stock card grids | Editorial choreography (`unslop-editorial-hero`, `impeccable`) with intentional typography & contrast |
+| Janky CSS transitions & unmotivated bounce effects | Purposeful easing curves, spring physics & scroll-scrubbed choreography (`design-motion-principles`, `animate`) |
+| Flat Three.js meshes, memory leaks, 100% GPU drain | ACES Filmic tone mapping, PBR clearcoat materials, DPR capping & deterministic disposal (`threejs-*`) |
+| Waterfalls, unnecessary re-renders, bloated bundles | Next.js App Router, React 19 & Suspense optimization rules (`vercel-react-best-practices`) |
+
+---
+
 ## Live Production Showcase
 
 Every screen below was designed and engineered using the skills in this repository—combining editorial typography, scroll-driven choreography, and real-time Three.js WebGL scenes.
@@ -120,16 +133,27 @@ Built on the open [Agent Skills specification](https://github.com/anthropics/ski
 
 ---
 
-## Example Prompts
+## Practical Usage Recipes
 
+**1. Strip AI slop from a landing page hero**
 ```text
-Audit this hero section with unslop-editorial-hero and impeccable: strip generic
-SaaS badges, tighten typography hierarchy, and add a scroll-scrubbed 3D transition.
+Audit this hero section using unslop-editorial-hero and impeccable: remove
+generic SaaS badges and card clutter, tighten the display typography hierarchy,
+and add a smooth scroll-driven transition.
 ```
 
+**2. Upgrade a Three.js scene to production PBR quality**
 ```text
-Tune this Three.js scene with threejs-lighting, threejs-materials, and
-threejs-performance: ACES Filmic tone mapping, PBR clearcoat, and DPR capping.
+Apply threejs-lighting, threejs-materials, and threejs-performance to this
+canvas: enable ACES Filmic tone mapping, tune MeshPhysicalMaterial clearcoat,
+cap DPR, pause off-screen with IntersectionObserver, and dispose all GPU buffers.
+```
+
+**3. Optimize a Next.js App Router dashboard**
+```text
+Review this page with vercel-react-best-practices and web-design-guidelines:
+eliminate client fetch waterfalls, wrap async sections in Suspense boundaries,
+and verify keyboard focus and ARIA contrast compliance.
 ```
 
 ---
