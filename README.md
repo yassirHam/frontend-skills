@@ -24,30 +24,30 @@ Every screen below was designed and engineered using the skills in this reposito
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/yassirHam/THE-THIRD-EYE-NASA-APPS-CHALLENGE">
-        <img src="assets/third-eye-hero.jpg" alt="The Third Eye — 3D Orbital Hero" width="100%" />
+      <a href="https://my-portfolio-omega-gold-02ncpqgnbm.vercel.app">
+        <img src="assets/portfolio-hero.jpg" alt="Yassir Hamri Portfolio — Editorial Hero" width="100%" />
       </a><br/>
-      <sub><b>The Third Eye</b> — 3D orbital PBR eye over real-time WebGL Earth</sub>
+      <sub><b>Portfolio Hero</b> — Editorial typography, topographic shader & portrait illumination</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/yassirHam/THE-THIRD-EYE-NASA-APPS-CHALLENGE">
-        <img src="assets/third-eye-story.jpg" alt="The Third Eye — Interactive Scrollytelling" width="100%" />
+      <a href="https://my-portfolio-omega-gold-02ncpqgnbm.vercel.app">
+        <img src="assets/portfolio-footer.jpg" alt="Yassir Hamri Portfolio — Illustrated Footer" width="100%" />
       </a><br/>
-      <sub><b>The Third Eye</b> — Editorial scrollytelling & interactive dual-sensor NASA chart</sub>
+      <sub><b>Portfolio Footer</b> — Custom editorial illustration & clean typographic closure</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://my-portfolio-omega-gold-02ncpqgnbm.vercel.app">
-        <img src="assets/portfolio-constraint.jpg" alt="YH / TRACE Portfolio — Constraint Allocation" width="100%" />
+      <a href="https://github.com/yassirHam/THE-THIRD-EYE-NASA-APPS-CHALLENGE">
+        <img src="assets/third-eye-hero.jpg" alt="The Third Eye — 3D Orbital Eye & Earth" width="100%" />
       </a><br/>
-      <sub><b>YH / TRACE Portfolio</b> — Interactive 3D constraint allocation graph</sub>
+      <sub><b>The Third Eye</b> — 3D orbital PBR eye over WebGL Earth with interactive narration</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://my-portfolio-omega-gold-02ncpqgnbm.vercel.app">
-        <img src="assets/portfolio-reason.jpg" alt="YH / TRACE Portfolio — Inference Graph" width="100%" />
+      <a href="https://github.com/yassirHam/THE-THIRD-EYE-NASA-APPS-CHALLENGE">
+        <img src="assets/third-eye-compare.jpg" alt="The Third Eye — MODIS vs VIIRS 3D Grid" width="100%" />
       </a><br/>
-      <sub><b>YH / TRACE Portfolio</b> — Real-time WebGL inference graph & editorial type</sub>
+      <sub><b>The Third Eye</b> — Real-time 3D MODIS vs VIIRS orbital satellite grid comparison</sub>
     </td>
   </tr>
 </table>
@@ -140,10 +140,10 @@ threejs-performance: ACES Filmic tone mapping, PBR clearcoat, and DPR capping.
 frontend-skills/
 ├── assets/
 │   ├── hero-banner.png
+│   ├── portfolio-hero.jpg
+│   ├── portfolio-footer.jpg
 │   ├── third-eye-hero.jpg
-│   ├── third-eye-story.jpg
-│   ├── portfolio-constraint.jpg
-│   ├── portfolio-reason.jpg
+│   ├── third-eye-compare.jpg
 │   └── architecture-stack.png
 ├── skills/
 │   ├── unslop-editorial-hero/
