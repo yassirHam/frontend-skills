@@ -12,25 +12,49 @@
 
 <p align="center">
   <strong>Production AI agent skills for high-craft editorial frontends, motion choreography, and real-time Three.js PBR WebGL.</strong><br/>
-  Battle-tested while engineering the <strong>7didan</strong> interactive web experience.
+  Battle-tested across <a href="https://my-portfolio-omega-gold-02ncpqgnbm.vercel.app"><strong>YH / TRACE Portfolio</strong></a> and <a href="https://github.com/yassirHam/THE-THIRD-EYE-NASA-APPS-CHALLENGE"><strong>The Third Eye (NASA Space Apps)</strong></a>.
 </p>
 
 ---
 
-## Visual Showcase & Architecture
+## Live Production Showcase
+
+Every screen below was designed and engineered using the skills in this repository—combining editorial typography, scroll-driven choreography, and real-time Three.js WebGL scenes.
 
 <table>
   <tr>
-    <td align="center" width="52%">
-      <img src="assets/7didan-showcase.jpg" alt="7didan Editorial Showcase" width="100%" /><br/>
-      <sub><b>Built with these skills</b> — Five-beat editorial choreography & real-time 3D</sub>
+    <td align="center" width="50%">
+      <a href="https://github.com/yassirHam/THE-THIRD-EYE-NASA-APPS-CHALLENGE">
+        <img src="assets/third-eye-hero.jpg" alt="The Third Eye — 3D Orbital Hero" width="100%" />
+      </a><br/>
+      <sub><b>The Third Eye</b> — 3D orbital PBR eye over real-time WebGL Earth</sub>
     </td>
-    <td align="center" width="48%">
-      <img src="assets/architecture-stack.png" alt="4-Layer Frontend Skill Stack" width="100%" /><br/>
-      <sub><b>4-Layer Progressive Skill Architecture</b> — Craft → Motion → WebGL → Runtime</sub>
+    <td align="center" width="50%">
+      <a href="https://github.com/yassirHam/THE-THIRD-EYE-NASA-APPS-CHALLENGE">
+        <img src="assets/third-eye-story.jpg" alt="The Third Eye — Interactive Scrollytelling" width="100%" />
+      </a><br/>
+      <sub><b>The Third Eye</b> — Editorial scrollytelling & interactive dual-sensor NASA chart</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://my-portfolio-omega-gold-02ncpqgnbm.vercel.app">
+        <img src="assets/portfolio-constraint.jpg" alt="YH / TRACE Portfolio — Constraint Allocation" width="100%" />
+      </a><br/>
+      <sub><b>YH / TRACE Portfolio</b> — Interactive 3D constraint allocation graph</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://my-portfolio-omega-gold-02ncpqgnbm.vercel.app">
+        <img src="assets/portfolio-reason.jpg" alt="YH / TRACE Portfolio — Inference Graph" width="100%" />
+      </a><br/>
+      <sub><b>YH / TRACE Portfolio</b> — Real-time WebGL inference graph & editorial type</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="assets/architecture-stack.png" alt="4-Layer Frontend Skill Stack" width="100%" />
+</p>
 
 ---
 
@@ -116,7 +140,10 @@ threejs-performance: ACES Filmic tone mapping, PBR clearcoat, and DPR capping.
 frontend-skills/
 ├── assets/
 │   ├── hero-banner.png
-│   ├── 7didan-showcase.jpg
+│   ├── third-eye-hero.jpg
+│   ├── third-eye-story.jpg
+│   ├── portfolio-constraint.jpg
+│   ├── portfolio-reason.jpg
 │   └── architecture-stack.png
 ├── skills/
 │   ├── unslop-editorial-hero/
