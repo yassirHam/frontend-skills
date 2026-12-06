@@ -98,7 +98,7 @@ Built on the open [Agent Skills specification](https://github.com/anthropics/ski
 
 ---
 
-## Included Skills (`15`)
+## Included Skills (`20`)
 
 ### Editorial Choreography & Design Craft
 | Skill | Role |
@@ -130,6 +130,15 @@ Built on the open [Agent Skills specification](https://github.com/anthropics/ski
 | Skill | Role |
 | --- | --- |
 | [`vercel-react-best-practices`](skills/vercel-react-best-practices/SKILL.md) | Next.js App Router, React 19, Suspense boundaries, and bundle optimization |
+
+### Scroll Stories & Data Dashboards
+| Skill | Role |
+| --- | --- |
+| [`design-reference-intake`](skills/design-reference-intake/SKILL.md) | Extract frames from reference videos, rasterise and crop PDF plans, and turn references into named mechanics before coding |
+| [`palette-from-source`](skills/palette-from-source/SKILL.md) | k-means palette from the subject's own render or photo, snapped to Radix Colors steps, with role assignment |
+| [`scroll-built-3d-story`](skills/scroll-built-3d-story/SKILL.md) | Scroll-scrubbed build of a 3D model from real plans: phases, ghost-to-solid, instanced stagger, HUD-safe framing with `setViewOffset`, render wipe finale |
+| [`r3f-click-to-inspect`](skills/r3f-click-to-inspect/SKILL.md) | Click a part to fly the camera to it and open a data panel; instanced hit metadata, focus poses, reticle, scroll lock |
+| [`period-compare-dashboard`](skills/period-compare-dashboard/SKILL.md) | Year/month picker that is itself a chart, compare mode, heatmap month selection, animated measures with deltas, partial-data honesty |
 
 ---
 
