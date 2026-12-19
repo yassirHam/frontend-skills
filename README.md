@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/yassirHam/frontend-skills/stargazers"><img src="https://img.shields.io/github/stars/yassirHam/frontend-skills?style=flat-square&color=00CCAA" alt="GitHub Stars" /></a>
-  <img src="https://img.shields.io/badge/skills-15-408AFF?style=flat-square" alt="15 Skills" />
+  <img src="https://img.shields.io/badge/skills-69-408AFF?style=flat-square" alt="69 Skills" />
   <img src="https://img.shields.io/badge/standard-Agent%20Skills-00CCAA?style=flat-square" alt="Agent Skills Standard" />
   <img src="https://img.shields.io/badge/stack-Next.js%20%C2%B7%20Three.js%20%C2%B7%20Motion-141824?style=flat-square" alt="Next.js Three.js Motion" />
   <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT License" />
@@ -19,7 +19,7 @@
 
 ## Why `frontend-skills`? (Key Benefits)
 
-Out-of-the-box AI coding agents default to generic purple-gradient SaaS templates, uncalibrated Three.js lighting, and unoptimized React renders. These 15 modular skills enforce real production craft automatically:
+Out-of-the-box AI coding agents default to generic purple-gradient SaaS templates, uncalibrated Three.js lighting, and unoptimized React renders. These modular skills enforce real production craft automatically:
 
 | Default AI frontend output | With `frontend-skills` |
 | --- | --- |
@@ -73,7 +73,7 @@ Every screen below was designed and engineered using the skills in this reposito
 
 ## Quick Start
 
-Install all 15 skills into **Claude Code**, **Cursor**, **Antigravity**, **Codex**, or any agent supporting `.agents/skills`:
+Install all 69 skills into **Claude Code**, **Cursor**, **Antigravity**, **Codex**, or any agent supporting `.agents/skills`:
 
 ```bash
 npx skills add yassirHam/frontend-skills
@@ -82,6 +82,7 @@ npx skills add yassirHam/frontend-skills
 Install a specific skill on demand:
 
 ```bash
+npx skills add yassirHam/frontend-skills --skill secret-sauce
 npx skills add yassirHam/frontend-skills --skill unslop-editorial-hero
 npx skills add yassirHam/frontend-skills --skill threejs-materials
 ```
@@ -98,7 +99,7 @@ Built on the open [Agent Skills specification](https://github.com/anthropics/ski
 
 ---
 
-## Included Skills (`20`)
+## Featured Skills
 
 ### Editorial Choreography & Design Craft
 | Skill | Role |
@@ -134,6 +135,7 @@ Built on the open [Agent Skills specification](https://github.com/anthropics/ski
 ### Scroll Stories & Data Dashboards
 | Skill | Role |
 | --- | --- |
+| [`secret-sauce`](skills/secret-sauce/SKILL.md) | Interactive WebGL product stories with live refraction, scroll choreography and evidence visitors can understand on the page |
 | [`design-reference-intake`](skills/design-reference-intake/SKILL.md) | Extract frames from reference videos, rasterise and crop PDF plans, and turn references into named mechanics before coding |
 | [`palette-from-source`](skills/palette-from-source/SKILL.md) | k-means palette from the subject's own render or photo, snapped to Radix Colors steps, with role assignment |
 | [`scroll-built-3d-story`](skills/scroll-built-3d-story/SKILL.md) | Scroll-scrubbed build of a 3D model from real plans: phases, ghost-to-solid, instanced stagger, HUD-safe framing with `setViewOffset`, render wipe finale |

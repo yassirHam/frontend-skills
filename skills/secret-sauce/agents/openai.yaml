@@ -1,0 +1,4 @@
+interface:
+  display_name: "Secret Sauce"
+  short_description: "Build interactive 3D stories from product evidence"
+  default_prompt: "Use $secret-sauce to turn my product into an interactive, self-contained WebGL story."
