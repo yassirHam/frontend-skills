@@ -31,3 +31,14 @@ If native snapping sends small wheel ticks back to the same scene, test a scoped
 
 Use a capped drawing buffer. Defer heavy gallery work until after the first frame and avoid synchronous work on first input. Suspend idle rendering on hidden tabs. On unmount, cancel animation, disconnect observers and dispose targets, geometries, materials, textures and audio. In reduced motion mode redraw on changes, including resize, asset load and user input.
 Use the displayed value for both captions and highlights. For equally spaced scenes, set the active index to `Math.round(shown)` only when it changes. Use the target for input destinations. On a rapid reversal, verify that each caption still describes the visible subject. With WebGL unavailable, derive the index from native scroll instead.
+
+## Turn a gallery panel into a short film
+
+Choose a time-based demonstration when the important fact is a change. Keep its controls outside the moving surface so the text and buttons stay sharp under perspective.
+
+- Write a deterministic drawing function of source data and normalized time. Scrubbing backward must reconstruct the same frame. Use a stable random seed for decorative strands. Separate measured endpoints from interpolated movement. Show a scan or an order in flight during a transition and reveal the actual value on arrival.
+- Let the viewer see the problem before the intervention. For a forecast, reveal the estimate before the recorded outcome. For a queue, keep the old and new rules on one scale. For a proposed policy, distinguish alternate branches from events that actually happened.
+- For fixed data, render the timeline to a seekable MP4 with frequent keyframes. Use the same drawing function for the resting frames. For changing data, render to a canvas texture and upload only changed frames.
+- Use one muted, inline video element for the active panel. Map its VideoTexture in sRGB to the selected surface. Keep a still on the neighbors. Switch after current frame data is ready and stop the previous clip on chapter change. Do not compound color conversion or sample the last clip under a new title.
+- Use the media clock for progress. Let playback finish on a readable result. Expose pause, replay and keyboard-accessible seeking. Pause on tab hide and only resume if previously playing. With reduced motion, start on the result and allow deliberate playback. Show the video directly if WebGL is unavailable.
+- Test a cold load, a mid-clip seek, replay from the end, skipping two chapters, reversing during transition, and navigating away while rendering. Stop animation before accessing detached DOM nodes. Release the media source, textures, listeners and callbacks on exit.
